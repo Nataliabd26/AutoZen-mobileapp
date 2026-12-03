@@ -1,0 +1,40 @@
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/Matcha">
+
+
+    <TextView
+        android:id="@+id/txtDestinatario"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Responder a: cliente@email.com"
+        android:textStyle="bold"
+        android:textSize="16sp"
+        android:textColor="@color/Chocolate"
+        android:layout_marginBottom="12dp"
+        android:background="@color/Matcha"/>
+
+    <EditText
+        android:id="@+id/etContenidoRespuesta"
+        android:layout_width="match_parent"
+        android:layout_height="150dp"
+        android:hint="Escribe tu respuesta aquí..."
+        android:gravity="top"
+        android:background="@drawable/custom_edittext1"
+        android:padding="12dp"
+        android:inputType="textMultiLine" />
+
+    <Button
+        android:id="@+id/btnEnviarRespuesta"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Enviar respuesta"
+        android:textStyle="bold"
+        android:textColor="@color/Pistacho"
+        android:backgroundTint="@color/Chocolate"
+        android:layout_marginTop="16dp" />
+</LinearLayout>

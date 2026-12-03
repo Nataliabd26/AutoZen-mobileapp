@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:card_view="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="10dp"
+    card_view:cardCornerRadius="8dp"
+    card_view:cardElevation="6dp"
+    android:background="@color/white">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="10dp">
+
+        <!-- Imagen del vehículo -->
+        <ImageView
+            android:id="@+id/imgVehiculo"
+            android:layout_width="120dp"
+            android:layout_height="80dp"
+            android:scaleType="centerCrop"
+            android:layout_alignParentStart="true"
+            android:layout_centerVertical="true"
+            android:src="@drawable/car"
+            android:contentDescription="Imagen del vehículo" />
+
+        <!-- Etiqueta "Reservado" -->
+        <TextView
+            android:id="@+id/txtReservado"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Reservado"
+            android:textColor="@color/Chocolate"
+            android:textStyle="bold"
+            android:background="@drawable/badge_reserved"
+            android:paddingHorizontal="8dp"
+            android:paddingVertical="2dp"
+            android:visibility="gone"
+            android:layout_alignParentEnd="true"
+            android:layout_marginEnd="6dp"
+            android:layout_alignTop="@+id/imgVehiculo"
+            android:elevation="4dp" />
+
+        <!-- Contenedor de datos -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_toEndOf="@id/imgVehiculo"
+            android:layout_marginStart="12dp"
+            android:layout_alignTop="@id/imgVehiculo"
+            android:gravity="center_vertical">
+
+            <TextView
+                android:id="@+id/txtMarcaModelo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Marca Modelo"
+                android:textColor="@color/Chocolate"
+                android:textStyle="bold"
+                android:textSize="18sp" />
+
+            <TextView
+                android:id="@+id/txtCiudadPrecio"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Ciudad | Precio €/día"
+                android:textColor="@color/grisOscuro"
+                android:textSize="14sp"
+                android:paddingTop="4dp" />
+        </LinearLayout>
+
+        <!-- Botón editar -->
+        <ImageButton
+            android:id="@+id/btnEditarVehiculo"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_alignParentEnd="true"
+            android:layout_below="@id/txtReservado"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:src="@drawable/baseline_edit_24"
+            android:contentDescription="Editar vehículo"
+            android:tint="@color/Chocolate" />
+
+        <!-- Botón eliminar -->
+        <ImageButton
+            android:id="@+id/btnEliminarVehiculo"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_alignParentEnd="true"
+            android:layout_below="@id/btnEditarVehiculo"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:src="@drawable/baseline_cancel_24"
+            android:contentDescription="Eliminar vehículo"
+            android:tint="@color/Chocolate" />
+
+    </RelativeLayout>
+</androidx.cardview.widget.CardView>

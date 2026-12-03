@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="8dp">
+
+    <!-- Lista de reservas -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerViewReservas"
+        android:layout_width="match_parent"
+        android:layout_height="300dp"
+        android:padding="4dp" />
+
+    <!-- Texto cuando no hay reservas -->
+    <TextView
+        android:id="@+id/txtNoReservas"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="No hay reservas para esta filial"
+        android:textColor="@color/Chocolate"
+        android:layout_gravity="center"
+        android:visibility="gone"
+        android:paddingTop="8dp" />
+
+    <!-- Indicador de carga -->
+    <ProgressBar
+        android:id="@+id/progressBarReservas"
+        style="?android:attr/progressBarStyleLarge"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:visibility="gone"
+        android:paddingTop="8dp" />
+</LinearLayout>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Panel principal (visible para administrador y administrador_filial) -->
+    <item
+        android:id="@+id/nav_worker_main"
+        android:icon="@drawable/menu_principal"
+        android:title="Panel principal" />
+
+    <!-- Perfil del trabajador (visible para todos los roles) -->
+    <item
+        android:id="@+id/nav_worker_profile"
+        android:icon="@drawable/baseline_person_24"
+        android:title="Perfil" />
+
+    <!-- Gestión de trabajadores (solo visible para administrador) -->
+    <item
+        android:id="@+id/nav_manage_workers"
+        android:icon="@drawable/baseline_group_24"
+        android:title="Gestión de Trabajadores" />
+
+    <!-- Gestión de filiales (solo administrador) -->
+    <item
+        android:id="@+id/nav_manage_filiales"
+        android:icon="@drawable/baseline_location_on_24"
+        android:title="Gestión de Filiales" />
+
+    <!-- Gestión de vehículos (admin y admin_filial) -->
+    <item
+        android:id="@+id/nav_manage_vehicles"
+        android:icon="@drawable/car"
+        android:title="Gestión de Vehículos" />
+
+    <!-- Reservas (admin_filial) -->
+    <item
+        android:id="@+id/nav_worker_reservations"
+        android:icon="@drawable/baseline_calendar_month_24"
+        android:title="Reservas" />
+
+    <!-- Bandeja de entrada (solo asesor) -->
+    <item
+        android:id="@+id/nav_inbox"
+        android:icon="@drawable/baseline_email_24"
+        android:title="Bandeja de entrada" />
+
+    <!-- Cerrar sesión (visible para todos los roles) -->
+    <item
+        android:id="@+id/nav_worker_logout"
+        android:icon="@drawable/cerrar_sesion"
+        android:title="Cerrar sesión" />
+
+</menu>

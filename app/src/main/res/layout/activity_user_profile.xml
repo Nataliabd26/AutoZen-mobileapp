@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.drawerlayout.widget.DrawerLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/drawer_layout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/fondo"
+    tools:context="com.example.autozen.activities.UserProfileActivity">
+
+    <!-- Contenido principal -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <!-- Toolbar superior -->
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            android:background="@color/Pistacho"
+            app:titleTextColor="@color/Chocolate"
+            app:subtitleTextColor="@color/Chocolate"
+            app:navigationIconTint="@color/Chocolate" />
+
+        <!-- Título decorativo -->
+        <TextView
+            android:id="@+id/txtPanelReservas"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="Perfil de Usuario"
+            android:gravity="center"
+            android:textColor="@color/Chocolate"
+            android:textSize="22sp"
+            android:background="@drawable/custom_edittext1"
+            android:textStyle="bold" />
+
+        <!-- Contenedor de campos -->
+        <LinearLayout
+
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal"
+            android:padding="16dp">
+
+            <!-- Campo para Nombre -->
+            <EditText
+                android:id="@+id/editTextnombre"
+                style="@style/ChocolateEditText"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:hint="Nombre"
+                android:inputType="text"
+                android:layout_marginTop="16dp"
+                android:padding="10dp"
+                android:background="@drawable/custom_edittext1"
+                android:textSize="18sp" />
+
+            <!-- Campo para Apellidos -->
+            <EditText
+                android:id="@+id/editTextapellidos"
+                style="@style/ChocolateEditText"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:hint="Apellidos"
+                android:inputType="text"
+                android:layout_marginTop="16dp"
+                android:padding="10dp"
+                android:background="@drawable/custom_edittext1"
+                android:textSize="18sp" />
+
+            <!-- Campo para Email -->
+            <EditText
+                android:id="@+id/editTextemail"
+                style="@style/ChocolateEditText"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:hint="Email"
+                android:inputType="textEmailAddress"
+                android:layout_marginTop="16dp"
+                android:padding="10dp"
+                android:background="@drawable/custom_edittext1"
+                android:textSize="18sp" />
+
+            <!-- Campo para Contraseña -->
+            <EditText
+                android:id="@+id/editTextcontraseña"
+                style="@style/ChocolateEditText"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:hint="Contraseña"
+                android:inputType="textPassword"
+                android:layout_marginTop="16dp"
+                android:padding="10dp"
+                android:background="@drawable/custom_edittext1"
+                android:textSize="18sp" />
+
+            <!-- Campo para DNI -->
+            <EditText
+                android:id="@+id/editTextdni"
+                style="@style/ChocolateEditText"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:hint="DNI"
+                android:inputType="text"
+                android:layout_marginTop="16dp"
+                android:padding="10dp"
+                android:background="@drawable/custom_edittext1"
+                android:textSize="18sp" />
+
+            <!-- Botón para Guardar Cambios -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btmodificar"
+                style="@style/ChocolateButton"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="Guardar Cambios"
+                android:layout_marginTop="16dp"
+                android:textSize="18sp" />
+
+            <!-- Botón para Volver -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btvolver"
+                style="@style/ChocolateButton"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="Volver"
+                android:layout_marginTop="16dp"
+                android:textSize="18sp" />
+
+
+
+            <!-- Texto para mostrar errores -->
+            <TextView
+                android:id="@+id/errorModify"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/red"
+                android:visibility="gone"
+                android:textSize="16sp"
+                android:layout_marginTop="16dp" />
+
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Menú lateral -->
+    <com.google.android.material.navigation.NavigationView
+        android:id="@+id/nav_view"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:layout_gravity="start"
+        app:headerLayout="@layout/header_nav_drawer"
+        app:menu="@menu/nav_options" />
+
+</androidx.drawerlayout.widget.DrawerLayout>

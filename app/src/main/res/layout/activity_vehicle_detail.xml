@@ -1,0 +1,127 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/fondo"
+    android:padding="0dp">
+
+    <!-- Barra superior tipo Toolbar -->
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/detail_toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/Pistacho"
+        android:titleTextColor="@color/Chocolate"
+        android:elevation="4dp" />
+
+    <!-- Contenido desplazable con ScrollView -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal">
+
+    <!-- Imagen del vehículo -->
+        <ImageView
+            android:id="@+id/imgVehiculo"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:scaleType="centerCrop"
+            android:contentDescription="Imagen del vehículo"
+            android:src="@drawable/car"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Marca y modelo -->
+        <TextView
+            android:id="@+id/txtMarcaModelo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Marca Modelo"
+            android:textColor="@color/Chocolate"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Ciudad -->
+        <TextView
+            android:id="@+id/txtCiudad"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Ciudad"
+            android:textColor="@color/Chocolate"
+            android:textSize="16sp"
+            android:layout_marginBottom="4dp" />
+
+        <!-- Precio -->
+        <TextView
+            android:id="@+id/txtPrecio"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Precio €/día"
+            android:textColor="@color/Chocolate"
+            android:textSize="16sp"
+            android:layout_marginBottom="4dp" />
+
+        <!-- Kilómetros -->
+        <TextView
+            android:id="@+id/txtKilometros"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Kilómetros"
+            android:textColor="@color/Chocolate"
+            android:textSize="16sp"
+            android:layout_marginBottom="4dp" />
+
+        <!-- Plazas -->
+        <TextView
+            android:id="@+id/txtPlazas"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Plazas"
+            android:textColor="@color/Chocolate"
+            android:textSize="16sp"
+            android:layout_marginBottom="4dp" />
+
+        <!-- Año -->
+        <TextView
+            android:id="@+id/txtAno"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Año"
+            android:textColor="@color/Chocolate"
+            android:textSize="16sp"
+            android:layout_marginBottom="4dp" />
+
+        <!-- Transmisión -->
+        <TextView
+            android:id="@+id/txtTransmision"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Transmisión"
+            android:textColor="@color/Chocolate"
+            android:textSize="16sp"
+            android:layout_marginBottom="4dp" />
+
+        <!-- Botón Reservar fijo abajo -->
+        <Button
+            android:id="@+id/btnReservar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Reservar"
+            android:textAllCaps="false"
+            android:textStyle="bold"
+            android:backgroundTint="@color/Chocolate"
+            android:textColor="@color/Pistacho"
+            android:textSize="18sp"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="4dp" />
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

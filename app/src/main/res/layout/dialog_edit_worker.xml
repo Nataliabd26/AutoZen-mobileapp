@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="16dp"
+    android:background="@color/Pistacho">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+        <!-- Campo para Email -->
+        <EditText
+            android:id="@+id/etWorkerEmail"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Email"
+            android:inputType="textEmailAddress"
+            android:layout_marginTop="8dp"
+            android:padding="10dp"
+            android:background="@drawable/custom_edittext1"
+            android:textColor="@color/Chocolate"
+            android:textSize="16sp" />
+
+        <!-- Campo para Contraseña -->
+        <EditText
+            android:id="@+id/etWorkerPassword"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Contraseña"
+            android:inputType="textPassword"
+            android:layout_marginTop="8dp"
+            android:padding="10dp"
+            android:background="@drawable/custom_edittext1"
+            android:textColor="@color/Chocolate"
+            android:textSize="16sp" />
+
+        <!-- Campo para Nombre -->
+        <EditText
+            android:id="@+id/etWorkerNombre"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Nombre"
+            android:inputType="textPersonName"
+            android:layout_marginTop="8dp"
+            android:padding="10dp"
+            android:background="@drawable/custom_edittext1"
+            android:textColor="@color/Chocolate"
+            android:textSize="16sp" />
+
+        <!-- Campo para Apellidos -->
+        <EditText
+            android:id="@+id/etWorkerApellidos"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Apellidos"
+            android:inputType="textPersonName"
+            android:layout_marginTop="8dp"
+            android:padding="10dp"
+            android:background="@drawable/custom_edittext1"
+            android:textColor="@color/Chocolate"
+            android:textSize="16sp" />
+
+        <!-- Campo para DNI -->
+        <EditText
+            android:id="@+id/etWorkerDni"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="DNI"
+            android:inputType="text"
+            android:layout_marginTop="8dp"
+            android:padding="10dp"
+            android:background="@drawable/custom_edittext1"
+            android:textColor="@color/Chocolate"
+            android:textSize="16sp" />
+
+        <!-- Selector de Rol -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Rol"
+            android:textColor="@color/Chocolate"
+            android:textSize="16sp"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="4dp" />
+
+        <Spinner
+            android:id="@+id/spinnerWorkerRol"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:background="@drawable/custom_edittext1"
+            android:padding="8dp"
+            android:spinnerMode="dropdown" />
+
+        <!-- Selector de Filial -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Filial"
+            android:textColor="@color/Chocolate"
+            android:textSize="16sp"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="4dp" />
+
+        <Spinner
+            android:id="@+id/spinnerWorkerFilial"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:background="@drawable/custom_edittext1"
+            android:padding="8dp"
+            android:spinnerMode="dropdown" />
+
+        <!-- Espacio inferior para evitar solapamiento con botones -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="32dp" />
+
+    </LinearLayout>
+</ScrollView>

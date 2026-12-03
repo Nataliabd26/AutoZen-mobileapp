@@ -1,0 +1,82 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/fondo"
+    android:padding="0dp">
+
+    <!-- Barra superior con flecha de retroceso -->
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/list_toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/Pistacho"
+        android:titleTextColor="@color/Chocolate"
+        android:elevation="4dp" />
+
+    <!-- Buscador por texto (marca/modelo) -->
+    <EditText
+        android:id="@+id/searchText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Buscar por marca o modelo"
+        android:gravity="center"
+        android:drawableStart="@android:drawable/ic_menu_search"
+        android:inputType="text"
+        android:layout_margin="8dp"
+        android:background="@drawable/custom_edittext1" />
+
+    <!-- Filtros de precio mínimo y máximo -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="10dp"
+        android:layout_marginTop="4dp"
+        android:orientation="horizontal"
+        android:weightSum="2">
+
+        <EditText
+            android:id="@+id/minPrice"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:hint="Precio mínimo"
+            android:gravity="center"
+            android:inputType="numberDecimal"
+            android:background="@drawable/custom_edittext1"
+            android:layout_marginEnd="4dp" />
+
+        <EditText
+            android:id="@+id/maxPrice"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:hint="Precio máximo"
+            android:gravity="center"
+            android:inputType="numberDecimal"
+            android:background="@drawable/custom_edittext1"
+            android:layout_marginStart="4dp" />
+    </LinearLayout>
+
+    <!-- Lista de vehículos filtrados -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerViewFiltrado"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_margin="8dp" />
+
+    <!-- Botón aplicar filtros -->
+    <Button
+        android:id="@+id/btnFiltrar"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="Aplicar Filtros"
+        android:textAllCaps="false"
+        android:textStyle="bold"
+        android:textColor="@color/Pistacho"
+        android:backgroundTint="@color/Chocolate"
+        android:textSize="18sp"
+        android:layout_margin="8dp"
+        android:elevation="2dp" />
+</LinearLayout>

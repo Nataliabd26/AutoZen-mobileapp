@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:card_view="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    card_view:cardCornerRadius="8dp"
+    card_view:cardElevation="4dp"
+    android:background="@drawable/custom_edittext1">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="12dp">
+
+        <!-- Casilla de selección -->
+        <CheckBox
+            android:id="@+id/checkBoxSeleccion"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentStart="true"
+            android:layout_centerVertical="true"
+            android:buttonTint="@color/Chocolate"
+            android:focusable="false"
+            android:focusableInTouchMode="false"/>
+
+        <!-- Icono leído/no leído -->
+        <ImageView
+            android:id="@+id/iconEstado"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_alignParentEnd="true"
+            android:layout_marginStart="8dp"
+            android:layout_marginTop="4dp"
+            android:contentDescription="Estado del mensaje"
+            android:src="@drawable/baseline_mark_email_unread_24"
+            android:tint="@color/Chocolate"/>
+
+        <!-- Asunto del mensaje -->
+        <TextView
+            android:id="@+id/txtAsunto"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_toStartOf="@id/iconEstado"
+            android:layout_toEndOf="@id/checkBoxSeleccion"
+            android:text="Asunto del mensaje"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/Chocolate"
+            android:maxLines="2"
+            android:ellipsize="end" />
+
+        <!-- Email del remitente -->
+        <TextView
+            android:id="@+id/txtEmailRemitente"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/txtAsunto"
+            android:layout_toEndOf="@id/checkBoxSeleccion"
+            android:text="cliente@email.com"
+            android:textSize="14sp"
+            android:textColor="@color/Chocolate"
+            android:layout_marginTop="4dp" />
+
+        <!-- Fecha del mensaje -->
+        <TextView
+            android:id="@+id/txtFechaMensaje"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/txtEmailRemitente"
+            android:layout_toEndOf="@id/checkBoxSeleccion"
+            android:text="Recibido: 2025-09-24 12:30"
+            android:textSize="12sp"
+            android:textColor="@android:color/darker_gray"
+            android:layout_marginTop="2dp" />
+    </RelativeLayout>
+</androidx.cardview.widget.CardView>

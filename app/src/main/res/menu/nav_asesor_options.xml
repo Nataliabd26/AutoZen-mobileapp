@@ -1,0 +1,14 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_asesor_home"
+        android:title="Menú principal"
+        android:icon="@drawable/menu_principal" />
+    <item
+        android:id="@+id/nav_asesor_profile"
+        android:title="Perfil de Usuario"
+        android:icon="@drawable/baseline_person_24" />
+    <item
+        android:id="@+id/nav_asesor_logout"
+        android:title="Cerrar Sesión"
+        android:icon="@drawable/cerrar_sesion" />
+</menu>

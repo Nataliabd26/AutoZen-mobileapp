@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="12dp"
+    android:background="@drawable/custom_edittext1"
+    android:layout_marginBottom="8dp">
+
+    <CheckBox
+        android:id="@+id/checkBoxSeleccionCliente"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentStart="true"
+        android:layout_centerVertical="true"
+        app:buttonTint="@color/Chocolate" />
+
+    <ImageView
+        android:id="@+id/iconEstadoCliente"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:layout_alignParentEnd="true"
+        android:layout_centerVertical="true"
+        android:src="@drawable/baseline_mark_email_unread_24"
+        app:tint="@color/Chocolate" />
+
+    <TextView
+        android:id="@+id/txtAsuntoCliente"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_toEndOf="@id/checkBoxSeleccionCliente"
+        android:layout_toStartOf="@id/iconEstadoCliente"
+        android:text="Asunto del mensaje"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="@color/Chocolate"
+        android:maxLines="2"
+        android:ellipsize="end" />
+
+    <TextView
+        android:id="@+id/txtEmailRemitenteCliente"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/txtAsuntoCliente"
+        android:layout_toEndOf="@id/checkBoxSeleccionCliente"
+        android:layout_toStartOf="@id/iconEstadoCliente"
+        android:text="asesor@empresa.com"
+        android:textSize="14sp"
+        android:textColor="@color/Chocolate"
+        android:maxLines="1"
+        android:ellipsize="end" />
+
+    <TextView
+        android:id="@+id/txtFechaMensajeCliente"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/txtEmailRemitenteCliente"
+        android:layout_toEndOf="@id/checkBoxSeleccionCliente"
+        android:layout_toStartOf="@id/iconEstadoCliente"
+        android:text="Recibido: 2025-11-30 18:43:55"
+        android:textSize="12sp"
+        android:textColor="@android:color/darker_gray" />
+
+</RelativeLayout>

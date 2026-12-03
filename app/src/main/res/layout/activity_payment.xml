@@ -1,0 +1,295 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.drawerlayout.widget.DrawerLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/drawer_layout_payment"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/fondo"
+    tools:context="com.example.autozen.activities.PaymentActivity">
+
+    <!-- Contenido principal -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <!-- Toolbar superior -->
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/detail_toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            android:background="@color/Pistacho"
+            android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar"
+            app:popupTheme="@style/ThemeOverlay.AppCompat.Light" />
+
+        <!-- Título decorativo -->
+        <TextView
+            android:id="@+id/txtTituloPago"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="Método de pago"
+            android:gravity="center"
+            android:textColor="@color/Chocolate"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:background="@drawable/custom_edittext1" />
+
+        <!-- Scroll para asegurar visibilidad en todas las pantallas -->
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:fillViewport="true">
+
+            <LinearLayout
+                android:id="@+id/content_payment_wrapper"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <!-- Resumen del vehículo -->
+                <LinearLayout
+                    android:id="@+id/vehicleSummaryPayment"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="8dp"
+                    android:background="@drawable/custom_edittext1"
+                    android:layout_marginTop="8dp"
+                    android:layout_marginBottom="16dp">
+
+                    <ImageView
+                        android:id="@+id/imgMiniaturaVehiculo"
+                        android:layout_width="match_parent"
+                        android:layout_height="160dp"
+                        android:scaleType="centerCrop"
+                        android:layout_marginBottom="8dp"
+                        android:contentDescription="Imagen del vehículo a pagar"
+                        android:background="@drawable/custom_edittext1" />
+
+                    <TextView
+                        android:id="@+id/txtInfoVehiculo"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Marca Modelo - Ciudad - Precio"
+                        android:textSize="16sp"
+                        android:textColor="@color/Chocolate" />
+                </LinearLayout>
+
+                <!-- Resumen del importe -->
+                <TextView
+                    android:id="@+id/txtResumenImporte"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Importe total: 0,00 € (0 día/s)"
+                    android:textColor="@color/Chocolate"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:padding="10dp"
+                    android:layout_marginBottom="12dp"
+                    android:background="@drawable/custom_edittext1" />
+
+                <!-- Selección de método de pago -->
+                <TextView
+                    android:id="@+id/txtMetodoPago"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Seleccione método de pago"
+                    android:textColor="@color/Chocolate"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:padding="8dp"
+                    android:layout_marginBottom="8dp" />
+
+                <RadioGroup
+                    android:id="@+id/rgMetodoPago"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="8dp"
+                    android:background="@drawable/custom_edittext1">
+
+                    <RadioButton
+                        android:id="@+id/rbEfectivo"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="En efectivo al recoger el vehículo"
+                        android:textColor="@color/Chocolate"
+                        android:padding="8dp" />
+
+                    <RadioButton
+                        android:id="@+id/rbTarjeta"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Tarjeta débito/crédito"
+                        android:textColor="@color/Chocolate"
+                        android:padding="8dp" />
+                </RadioGroup>
+
+                <!-- Bloque de pago con tarjeta (inicialmente oculto) -->
+                <LinearLayout
+                    android:id="@+id/layoutTarjeta"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:visibility="gone"
+                    android:padding="12dp"
+                    android:layout_marginTop="16dp"
+                    android:background="@drawable/custom_edittext1">
+
+                    <!-- Datos de tarjeta -->
+                    <EditText
+                        android:id="@+id/etNumeroTarjeta"
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp"
+                        android:hint="Número de tarjeta (16 dígitos)"
+                        android:inputType="number"
+                        android:maxLength="16"
+                        android:padding="10dp"
+                        android:textColor="@color/Chocolate"
+                        android:textSize="18sp"
+                        android:layout_marginTop="8dp"
+                        android:background="@drawable/custom_edittext1" />
+
+                    <EditText
+                        android:id="@+id/etFechaVencimiento"
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp"
+                        android:hint="Fecha vencimiento (MM/YY)"
+                        android:inputType="text"
+                        android:padding="10dp"
+                        android:textColor="@color/Chocolate"
+                        android:textSize="18sp"
+                        android:layout_marginTop="16dp"
+                        android:background="@drawable/custom_edittext1" />
+
+                    <EditText
+                        android:id="@+id/etCVV"
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp"
+                        android:hint="CVV (3 dígitos)"
+                        android:inputType="numberPassword"
+                        android:maxLength="3"
+                        android:padding="10dp"
+                        android:textColor="@color/Chocolate"
+                        android:textSize="18sp"
+                        android:layout_marginTop="16dp"
+                        android:background="@drawable/custom_edittext1" />
+
+                    <EditText
+                        android:id="@+id/etTitular"
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp"
+                        android:hint="Titular de la tarjeta (Nombre y Apellido)"
+                        android:inputType="textPersonName"
+                        android:padding="10dp"
+                        android:textColor="@color/Chocolate"
+                        android:textSize="18sp"
+                        android:layout_marginTop="16dp"
+                        android:background="@drawable/custom_edittext1" />
+
+                    <!-- Datos personales del pagador (precargables) -->
+                    <TextView
+                        android:id="@+id/txtDatosPagador"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Datos del pagador"
+                        android:textColor="@color/Chocolate"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        android:padding="8dp"
+                        android:layout_marginTop="16dp" />
+
+                    <EditText
+                        android:id="@+id/etNombrePagador"
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp"
+                        android:hint="Nombre"
+                        android:inputType="textPersonName"
+                        android:padding="10dp"
+                        android:textColor="@color/Chocolate"
+                        android:textSize="18sp"
+                        android:layout_marginTop="8dp"
+                        android:background="@drawable/custom_edittext1" />
+
+                    <EditText
+                        android:id="@+id/etApellidosPagador"
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp"
+                        android:hint="Apellidos"
+                        android:inputType="textPersonName"
+                        android:padding="10dp"
+                        android:textColor="@color/Chocolate"
+                        android:textSize="18sp"
+                        android:layout_marginTop="16dp"
+                        android:background="@drawable/custom_edittext1" />
+
+                    <EditText
+                        android:id="@+id/etDniPagador"
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp"
+                        android:hint="DNI"
+                        android:inputType="text"
+                        android:padding="10dp"
+                        android:textColor="@color/Chocolate"
+                        android:textSize="18sp"
+                        android:layout_marginTop="16dp"
+                        android:background="@drawable/custom_edittext1" />
+
+                    <EditText
+                        android:id="@+id/etTelefonoPagador"
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp"
+                        android:hint="Número de teléfono"
+                        android:inputType="phone"
+                        android:padding="10dp"
+                        android:textColor="@color/Chocolate"
+                        android:textSize="18sp"
+                        android:layout_marginTop="16dp"
+                        android:background="@drawable/custom_edittext1" />
+                </LinearLayout>
+
+                <!-- Texto para errores -->
+                <TextView
+                    android:id="@+id/txtErrorPago"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/red"
+                    android:textSize="16sp"
+                    android:visibility="gone"
+                    android:layout_marginTop="12dp" />
+            </LinearLayout>
+        </ScrollView>
+
+        <!-- Botón fijo al final, siempre visible -->
+        <LinearLayout
+            android:id="@+id/footer_actions"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="16dp"
+            android:background="@android:color/transparent">
+
+            <Button
+                android:id="@+id/btnConfirmarPago"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="Confirmar Pago"
+                android:backgroundTint="@color/Chocolate"
+                android:textColor="@color/Pistacho"
+                android:textSize="18sp"
+                app:cornerRadius="20dp" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Menú lateral -->
+    <com.google.android.material.navigation.NavigationView
+        android:id="@+id/nav_view_payment"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:layout_gravity="start"
+        app:headerLayout="@layout/header_nav_drawer"
+        app:menu="@menu/nav_options" />
+
+</androidx.drawerlayout.widget.DrawerLayout>

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="16dp"
+    android:background="@color/Pistacho">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+        <!-- Campo para Nombre -->
+        <EditText
+            android:id="@+id/etFilialNombre"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Nombre"
+            android:inputType="textPersonName"
+            android:layout_marginTop="8dp"
+            android:padding="10dp"
+            android:background="@drawable/custom_edittext1"
+            android:textColor="@color/Chocolate"
+            android:textSize="16sp" />
+
+        <!-- Campo para Dirección -->
+        <EditText
+            android:id="@+id/etFilialDireccion"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Dirección"
+            android:inputType="textPostalAddress"
+            android:layout_marginTop="8dp"
+            android:padding="10dp"
+            android:background="@drawable/custom_edittext1"
+            android:textColor="@color/Chocolate"
+            android:textSize="16sp" />
+
+        <!-- Campo para Ciudad -->
+        <EditText
+            android:id="@+id/etFilialCiudad"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Ciudad"
+            android:inputType="textCapWords"
+            android:layout_marginTop="8dp"
+            android:padding="10dp"
+            android:background="@drawable/custom_edittext1"
+            android:textColor="@color/Chocolate"
+            android:textSize="16sp" />
+
+        <!-- Campo para Teléfono -->
+        <EditText
+            android:id="@+id/etFilialTelefono"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Teléfono"
+            android:inputType="phone"
+            android:layout_marginTop="8dp"
+            android:padding="10dp"
+            android:background="@drawable/custom_edittext1"
+            android:textColor="@color/Chocolate"
+            android:textSize="16sp" />
+
+        <!-- Espacio inferior -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="32dp" />
+
+    </LinearLayout>
+</ScrollView>

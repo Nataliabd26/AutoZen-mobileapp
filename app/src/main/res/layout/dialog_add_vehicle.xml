@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="16dp"
+    android:background="@color/Pistacho">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+        <!-- Marca -->
+        <EditText
+            android:id="@+id/etMarca"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Marca"
+            android:inputType="textCapWords"
+            android:layout_marginTop="8dp"
+            android:padding="10dp"
+            android:background="@drawable/custom_edittext1"
+            android:textColor="@color/Chocolate"
+            android:textSize="16sp" />
+
+        <!-- Modelo -->
+        <EditText
+            android:id="@+id/etModelo"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Modelo"
+            android:inputType="textCapWords"
+            android:layout_marginTop="8dp"
+            android:padding="10dp"
+            android:background="@drawable/custom_edittext1"
+            android:textColor="@color/Chocolate"
+            android:textSize="16sp" />
+
+        <!-- Año -->
+        <EditText
+            android:id="@+id/etAno"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Año"
+            android:inputType="number"
+            android:layout_marginTop="8dp"
+            android:padding="10dp"
+            android:background="@drawable/custom_edittext1"
+            android:textColor="@color/Chocolate"
+            android:textSize="16sp" />
+
+        <!-- Kilómetros -->
+
+        <!-- Precio -->
+        <EditText
+            android:id="@+id/etKilometros"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/custom_edittext1"
+            android:hint="Kilómetros"
+            android:inputType="number"
+            android:padding="10dp"
+            android:textColor="@color/Chocolate"
+            android:textSize="16sp" />
+
+        <EditText
+            android:id="@+id/etPrecio"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Precio €/día"
+            android:inputType="numberDecimal"
+            android:layout_marginTop="8dp"
+            android:padding="10dp"
+            android:background="@drawable/custom_edittext1"
+            android:textColor="@color/Chocolate"
+            android:textSize="16sp" />
+
+        <!-- Ciudad -->
+        <EditText
+            android:id="@+id/etCiudad"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Ciudad"
+            android:inputType="textCapWords"
+            android:layout_marginTop="8dp"
+            android:padding="10dp"
+            android:background="@drawable/custom_edittext1"
+            android:textColor="@color/Chocolate"
+            android:textSize="16sp" />
+
+        <!-- Plazas -->
+        <EditText
+            android:id="@+id/etPlazas"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Plazas"
+            android:inputType="number"
+            android:layout_marginTop="8dp"
+            android:padding="10dp"
+            android:background="@drawable/custom_edittext1"
+            android:textColor="@color/Chocolate"
+            android:textSize="16sp" />
+
+        <!-- Transmisión -->
+        <EditText
+            android:id="@+id/etTransmision"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Transmisión"
+            android:inputType="textCapWords"
+            android:layout_marginTop="8dp"
+            android:padding="10dp"
+            android:background="@drawable/custom_edittext1"
+            android:textColor="@color/Chocolate"
+            android:textSize="16sp" />
+
+        <!-- Botón para seleccionar imagen -->
+        <Button
+            android:id="@+id/btnSelectImage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Seleccionar imagen"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="@color/Chocolate"
+            android:textColor="@color/Pistacho"
+            android:textStyle="bold" />
+
+        <!-- Vista previa de la imagen seleccionada -->
+        <ImageView
+            android:id="@+id/imgPreview"
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:layout_marginTop="8dp"
+            android:scaleType="centerCrop"
+            android:background="@drawable/custom_edittext1"
+            android:contentDescription="Vista previa de imagen" />
+
+        <!-- Espacio inferior -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="32dp" />
+
+    </LinearLayout>
+</ScrollView>

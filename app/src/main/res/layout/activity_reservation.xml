@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Layout principal de la pantalla de reservas -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/fondo"
+    android:padding="0dp">
+
+    <!-- Barra superior tipo Toolbar -->
+
+    <!-- Sección resumen del vehículo que se va a reservar -->
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/detail_toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/Pistacho"
+        android:elevation="4dp"
+        android:titleTextColor="@color/Chocolate" />
+
+    <LinearLayout
+        android:id="@+id/vehicleSummary"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="8dp"
+        android:background="@drawable/custom_edittext1"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="16dp">
+
+        <!-- Imagen miniatura del vehículo -->
+        <ImageView
+            android:id="@+id/imgMiniaturaVehiculo"
+            android:layout_width="match_parent"
+            android:layout_height="160dp"
+            android:scaleType="centerCrop"
+            android:layout_marginBottom="8dp"
+            android:contentDescription="Imagen del vehículo a reservar"
+            android:background="@drawable/custom_edittext1" />
+
+
+        <!-- Título del resumen -->
+        <TextView
+            android:id="@+id/txtResumenVehiculo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Resumen del Vehículo"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/Chocolate"
+            android:layout_marginBottom="4dp" />
+
+        <!-- Detalles del vehículo -->
+        <TextView
+            android:id="@+id/txtInfoVehiculo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Marca Modelo - Ciudad - Precio"
+            android:textSize="16sp"
+            android:textColor="@color/Chocolate" />
+    </LinearLayout>
+
+    <!-- Campo de fecha de inicio con ícono de calendario -->
+    <EditText
+        android:id="@+id/etFechaInicio"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Fecha Inicio (yyyy-MM-dd)"
+        android:gravity="center"
+        android:inputType="none"
+        android:focusable="false"
+        android:clickable="true"
+        android:drawableStart="@drawable/baseline_calendar_month_24"
+        android:background="@drawable/custom_edittext1"
+        android:padding="12dp"
+        android:layout_marginBottom="8dp" />
+
+    <!-- Campo de hora de inicio con ícono de reloj -->
+    <EditText
+        android:id="@+id/etHoraInicio"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Hora Inicio (HH:mm)"
+        android:gravity="center"
+        android:inputType="none"
+        android:focusable="false"
+        android:clickable="true"
+        android:drawableStart="@drawable/baseline_lock_clock_24"
+        android:background="@drawable/custom_edittext1"
+        android:padding="12dp"
+        android:layout_marginBottom="8dp" />
+
+    <!-- Campo de fecha de fin con ícono -->
+    <EditText
+        android:id="@+id/etFechaFin"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Fecha Fin (yyyy-MM-dd)"
+        android:gravity="center"
+        android:inputType="none"
+        android:focusable="false"
+        android:clickable="true"
+        android:drawableStart="@drawable/baseline_calendar_month_24"
+        android:background="@drawable/custom_edittext1"
+        android:padding="12dp"
+        android:layout_marginBottom="8dp" />
+
+    <!-- Campo de hora de fin con ícono -->
+    <EditText
+        android:id="@+id/etHoraFin"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Hora Fin (HH:mm)"
+        android:gravity="center"
+        android:inputType="none"
+        android:focusable="false"
+        android:clickable="true"
+        android:drawableStart="@drawable/baseline_lock_clock_24"
+        android:background="@drawable/custom_edittext1"
+        android:padding="12dp"
+        android:layout_marginBottom="8dp" />
+
+    <!-- Botón para confirmar reserva -->
+    <Button
+        android:id="@+id/btnConfirmarReserva"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Confirmar Reserva"
+        android:backgroundTint="@color/Chocolate"
+        android:textColor="@color/Pistacho"
+        android:textStyle="bold"
+        android:textSize="18sp"
+        android:layout_marginTop="12dp"/>
+</LinearLayout>
+

@@ -1,0 +1,64 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="8dp"
+    android:gravity="center_vertical"
+    android:background="@android:color/transparent">
+
+    <!-- Nombre -->
+    <TextView
+        android:id="@+id/txtNombreFilial"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1.5"
+        android:text="Nombre"
+        android:textColor="@color/Chocolate"
+        android:textStyle="bold"
+        android:ellipsize="end"
+        android:maxLines="1" />
+
+    <!-- Ciudad -->
+    <TextView
+        android:id="@+id/txtCiudadFilial"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="Ciudad"
+        android:textColor="@color/Chocolate"
+        android:ellipsize="end"
+        android:maxLines="1" />
+
+    <!-- Teléfono -->
+    <TextView
+        android:id="@+id/txtTelefonoFilial"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="Teléfono"
+        android:textColor="@color/Chocolate"
+        android:ellipsize="end"
+        android:maxLines="1" />
+
+    <!--️ Botón Modificar -->
+    <ImageButton
+        android:id="@+id/btnEditarFilial"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:src="@drawable/baseline_edit_24"
+        android:contentDescription="Modificar filial"
+        app:tint="@color/Chocolate" />
+
+    <!-- Botón Eliminar -->
+    <ImageButton
+        android:id="@+id/btnEliminarFilial"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:src="@drawable/baseline_cancel_24"
+        android:contentDescription="Eliminar filial"
+        app:tint="@color/Chocolate" />
+
+</LinearLayout>

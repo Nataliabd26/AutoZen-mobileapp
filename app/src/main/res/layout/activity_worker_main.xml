@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.drawerlayout.widget.DrawerLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/drawer_layout_worker"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    tools:context=".WorkerMainActivity">
+
+    <!-- CONTENEDOR PRINCIPAL -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/fondo"
+        android:orientation="vertical"
+        android:gravity="top"
+        android:fitsSystemWindows="true">
+
+        <!-- TOOLBAR -->
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/toolbar_worker"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            android:background="@color/Pistacho"
+            android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar"
+            app:popupTheme="@style/ThemeOverlay.AppCompat.Light" />
+
+        <!-- TEXTO DE BIENVENIDA -->
+        <TextView
+            android:id="@+id/txtBienvenida"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:padding="12dp"
+            android:background="@drawable/custom_edittext1"
+            android:gravity="center"
+            android:text="Panel de trabajadores"
+            android:textColor="@color/Chocolate"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <!-- BOTONES CENTRALES -->
+        <Button
+            android:id="@+id/btnGestionTrabajadores"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Gestión de Trabajadores"
+            android:textColor="@color/Pistacho"
+            android:backgroundTint="@color/Chocolate"
+            android:layout_margin="7dp"/>
+
+        <Button
+            android:id="@+id/btnGestionFiliales"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Gestión de Filiales"
+            android:textColor="@color/Pistacho"
+            android:backgroundTint="@color/Chocolate"
+            android:layout_margin="7dp"/>
+
+        <Button
+            android:id="@+id/btnGestionVehiculos"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="7dp"
+            android:textColor="@color/Pistacho"
+            android:backgroundTint="@color/Chocolate"
+            android:text="Gestión de Vehículos" />
+
+        <Button
+            android:id="@+id/btnReservas"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Gestión de Reservas"
+            android:textColor="@color/Pistacho"
+            android:backgroundTint="@color/Chocolate"
+            android:layout_margin="7dp"/>
+
+    </LinearLayout>
+
+    <!-- NAVEGACIÓN LATERAL -->
+    <com.google.android.material.navigation.NavigationView
+        android:id="@+id/nav_view_worker"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:layout_gravity="start"
+        android:fitsSystemWindows="true"
+        app:headerLayout="@layout/header_nav_drawer"
+        app:menu="@menu/nav_worker_options" />
+
+</androidx.drawerlayout.widget.DrawerLayout>

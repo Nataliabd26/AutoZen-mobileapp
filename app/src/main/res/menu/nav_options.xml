@@ -1,0 +1,33 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_main"
+            android:icon="@drawable/menu_principal"
+            android:title="Inicio" />
+
+        <item
+            android:id="@+id/nav_user"
+            android:title="Perfil Usuario"
+            android:icon="@drawable/perfil_icono" />
+
+        <item
+            android:id="@+id/nav_favorites"
+            android:title="Mis Favoritos"
+            android:icon="@drawable/baseline_favorite_24" />
+
+        <item
+            android:id="@+id/nav_reservations"
+            android:title="Mis Reservas"
+            android:icon="@drawable/baseline_calendar_month_24" />
+
+        <item
+            android:id="@+id/nav_customer_service"
+            android:title="Atención al cliente"
+            android:icon="@drawable/baseline_email_24" />
+
+        <item
+            android:id="@+id/nav_logout"
+            android:title="Cerrar Sesión"
+            android:icon="@drawable/cerrar_sesion" />
+    </group>
+</menu>

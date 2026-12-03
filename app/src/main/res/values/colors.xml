@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="purple">#a044b3</color>
+    <color name="pink">#d598a3</color>
+    <color name="lila">#e69ae2</color>
+    <color name="yellow">#fff6be</color>
+    <color name="red">#9a0000</color>
+    <color name="turquesa">#86cbc8</color>
+    <color name="violeta">#c19eee</color>
+    <color name="grisOscuro">#8C8C8C</color>
+    <color name="rosaPalo">#efdef9</color>
+    <color name = "Artemisia">#e3ebea</color>
+    <color name = "PurpuraSeco">#a29aa0</color>
+    <color name = "Pistacho">#e0f3d6</color>
+    <color name = "Matcha">#94AB84</color>
+    <color name = "Chocolate">#391b19</color>
+    <color name="LeidoGray">#808080</color>
+
+
+</resources>
